@@ -1,0 +1,39 @@
+.spinner{ 
+       position: fixed;
+       top: 0;
+       left: 0;
+       height: 100%;
+       width: 100%;
+       display: flex;
+       justify-content: center;
+       align-items:center;
+       background-color: rgba(255,255,255,0.8);
+    }
+
+
+
+    .productCard{ 
+           height: 100%;
+           flex:1;
+    } 
+
+    .productCard h4{ 
+          text-overflow: ellipsis;
+          white-space: nowrap;
+          overflow:hidden ;
+    }
+
+   .productCard .card-body img{
+             height: 350px;
+             width: 350px;
+    }
+
+
+
+
+    @media (max-width:1010px) {
+         .productCard .card-body img{ 
+                   height: 100%;
+                   width: 100%;
+         }
+    }
